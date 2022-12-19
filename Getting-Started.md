@@ -16,13 +16,13 @@ to achive this i chose the domain `automation01.local` and its subdomains:
 
 the ssl certs i generated like this:  
 ```sh
-openssl req \ 
--x509 \ 
--nodes \  
--days 365 \  
--subj "/C=<Country example: DE>/ST=<State example: NRW>/O=<org example: Google Inc.>/CN=node-red.automation01.local" \  
--addext "subjectAltName=DNS:node-red.automation01.local" \  
--newkey rsa:2048 \  
--keyout host_privates/node-red-selfsigned.key \  
--out host_certs/node-red-selfsigned.crt;  
+openssl req \
+-x509 \
+-nodes \
+-days 365 \
+-subj "/C=<Country example: DE>/ST=<State example: NRW>/O=<org example: Google Inc.>/CN=node-red.automation01.local" \
+-addext "subjectAltName=DNS:node-red.automation01.local" \
+-newkey rsa:2048 \
+-keyout host_privates/node-red-selfsigned.key \
+-out host_certs/node-red-selfsigned.crt;
 ```
